@@ -3,6 +3,11 @@
      "module": "ESNext",
      "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
+    "allowImportingTsExtensions": true,
+     "target": "ES2022",
+    "skipLibCheck": true,
+    
+    "noEmit": true,
      "moduleResolution": "bundler",
     "jsx": "react-jsx",
     "baseUrl": ".",
@@ -11,5 +16,6 @@
         "./src/*"
       ]
     }
-  }
+  },
+   "include": ["src"]
 }

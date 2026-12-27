@@ -1,0 +1,28 @@
+{
+  "name": "free-wager",
+  "version": "1.0.0",
+  "description": "A platform for daily wagers",
+  "homepage": "https://github.com/Raqib-Ali/freeWager#readme",
+  "bugs": {
+    "url": "https://github.com/Raqib-Ali/freeWager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://Raqib-Ali@github.com/Raqib-Ali/freeWager.git"
+  },
+  "license": "ISC",
+  "author": "Raqib Ali",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "install-all": "npm install && npm run install-client && npm run install-server",
+    "install-client": "npm install --prefix client",
+    "install-server": "npm install --prefix backend"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
