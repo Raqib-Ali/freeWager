@@ -3,7 +3,7 @@ import "./Ad.css";
 import { useEffect, useRef, useState } from "react";
 export function Ad() {
   const param = useParams();
-  const [product, setProduct] = useState({});
+  const [product, setProduct] = useState(null);
   const [images, setImages] = useState([]);
   const [count, setCount] = useState(0);
   const countRef = useRef(0);
